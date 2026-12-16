@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#be185d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="295" cy="140" r="38" fill="#fef08a" opacity="0.9"/>
+  <path d="M0 360 Q120 315 230 350 T400 330 L400 420 L0 420 Z" fill="#1e1b4b" opacity="0.8"/>
+  <rect x="135" y="235" width="130" height="85" rx="14" fill="#f59e0b" stroke="#fef3c7" stroke-width="2"/>
+  <rect x="150" y="250" width="42" height="32" rx="4" fill="#1e1b4b"/>
+  <rect x="208" y="250" width="42" height="32" rx="4" fill="#1e1b4b"/>
+  <circle cx="165" cy="322" r="10" fill="#0f172a"/><circle cx="235" cy="322" r="10" fill="#0f172a"/>
+  <text x="200" y="75" text-anchor="middle" fill="#fbcfe8" font-family="system-ui,sans-serif" font-size="12" letter-spacing="5">ONE NIGHT • ONE SONG</text>
+  <text x="200" y="480" text-anchor="middle" fill="#ffffff" font-family="Georgia,serif" font-size="30" font-style="italic" letter-spacing="2">Midnight in</text>
+  <text x="200" y="528" text-anchor="middle" fill="#fde047" font-family="Georgia,serif" font-size="44" font-weight="bold" letter-spacing="5">LISBON</text>
+</svg>

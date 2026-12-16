@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f0a07"/>
+      <stop offset="50%" stop-color="#5c1910"/>
+      <stop offset="100%" stop-color="#0f0708"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="34%" r="34%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="60%" stop-color="#ea580c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="200" cy="205" r="135" fill="url(#sun)"/>
+  <circle cx="200" cy="205" r="64" fill="#fbbf24" opacity="0.9"/>
+  <path d="M0 365 L55 315 L95 335 L145 275 L200 310 L255 268 L315 320 L360 295 L400 345 L400 600 L0 600 Z" fill="#120809"/>
+  <rect x="148" y="252" width="104" height="65" fill="#1f0f0c" stroke="#f59e0b" stroke-width="1.5"/>
+  <path d="M148 252 L162 232 L176 252 L190 232 L204 252 L218 232 L232 252 L252 252" fill="#f59e0b"/>
+  <text x="200" y="70" text-anchor="middle" fill="#fde68a" font-family="system-ui,sans-serif" font-size="12" letter-spacing="5">SAGA OF THE ARAVALLIS</text>
+  <text x="200" y="476" text-anchor="middle" fill="#ffffff" font-family="Georgia,serif" font-size="42" font-weight="bold" letter-spacing="5">MEWAR</text>
+  <text x="200" y="520" text-anchor="middle" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="28" font-weight="700" letter-spacing="8">RISING</text>
+  <text x="200" y="560" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="11" letter-spacing="3">EXPERIENCE IN IMAX &amp; DOLBY ATMOS</text>
+</svg>

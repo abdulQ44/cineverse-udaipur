@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="55%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="290" cy="145" r="42" fill="#fef3c7" opacity="0.9"/>
+  <path d="M90 295 L130 245 L170 295 L230 240 L270 295 L310 250 L330 295 Z" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+  <rect x="0" y="295" width="400" height="115" fill="#0b1528" opacity="0.88"/>
+  <line x1="80" y1="322" x2="320" y2="322" stroke="#fde68a" stroke-width="2" opacity="0.5"/>
+  <line x1="115" y1="344" x2="285" y2="344" stroke="#38bdf8" stroke-width="2" opacity="0.45"/>
+  <line x1="145" y1="366" x2="255" y2="366" stroke="#fde68a" stroke-width="1.5" opacity="0.35"/>
+  <text x="200" y="74" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="12" letter-spacing="5">UDAIPUR • A MUSICAL ROMANCE</text>
+  <text x="200" y="476" text-anchor="middle" fill="#ffffff" font-family="Georgia,serif" font-size="30" font-style="italic" letter-spacing="2">Monsoon over</text>
+  <text x="200" y="524" text-anchor="middle" fill="#fde047" font-family="Georgia,serif" font-size="42" font-weight="bold" letter-spacing="5">PICHOLA</text>
+</svg>

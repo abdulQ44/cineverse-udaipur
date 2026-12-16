@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineVerse Udaipur Admin Panel</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="/admin" class="brand">
+        <span class="brand-mark">A</span>
+        <span>CineVerse Udaipur <span style="color:var(--accent-bright);">Admin</span></span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="/" class="btn btn-sm">← Customer Site</a>
+        <div id="adminAuthStatus"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Admin Login Gate -->
+  <main id="adminLoginGate" class="container" style="max-width:460px;padding-top:64px;display:none;">
+    <div class="panel" style="padding:28px;">
+      <div style="margin-bottom:18px;">
+        <span class="badge badge-gold">Staff &amp; Management Portal</span>
+        <h1 style="font-size:1.6rem;margin-top:10px;">Admin Sign In</h1>
+        <p class="movie-meta" id="adminGateNote">Sign in with an administrator account to manage movies, screens, showtimes, and bookings.</p>
+      </div>
+
+      <form id="adminLoginForm">
+        <div class="form-group">
+          <label for="adminEmail">Admin Email</label>
+          <input class="form-control" type="email" id="adminEmail" required placeholder="admin@cineverse.local" />
+        </div>
+        <div class="form-group">
+          <label for="adminPassword">Password</label>
+          <input class="form-control" type="password" id="adminPassword" required placeholder="Enter password" />
+        </div>
+        <div id="adminLoginError" style="color:#fda4af;font-size:0.85rem;margin-bottom:12px;"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign In to Admin Panel</button>
+      </form>
+
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <span class="movie-meta">Demo: admin@cineverse.local</span>
+        <button type="button" class="btn btn-sm" id="fillDemoAdminBtn">Fill Demo Admin</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Admin Workspace -->
+  <div id="adminWorkspace" class="admin-shell" style="display:none;">
+    <aside class="admin-sidebar" aria-label="Admin sections">
+      <button class="sidebar-btn active" data-tab="movies">🎬 Movies</button>
+      <button class="sidebar-btn" data-tab="showtimes">🕒 Showtimes</button>
+      <button class="sidebar-btn" data-tab="screens">🏟️ Screens &amp; Halls</button>
+      <button class="sidebar-btn" data-tab="bookings">🎟️ Bookings</button>
+    </aside>
+
+    <section id="adminTabContent"></section>
+  </div>
+
+  <!-- Generic Admin CRUD Modal -->
+  <div class="modal-backdrop" id="adminCrudModal">
+    <div class="modal" style="max-width:640px;" role="dialog" aria-modal="true" aria-labelledby="adminCrudTitle">
+      <div class="modal-header">
+        <h2 id="adminCrudTitle">Edit Item</h2>
+        <button class="modal-close" id="closeAdminModalBtn" aria-label="Close modal">✕</button>
+      </div>
+      <div id="adminCrudBody"></div>
+    </div>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/admin.js"></script>
+</body>
+</html>

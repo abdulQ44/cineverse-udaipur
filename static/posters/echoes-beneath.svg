@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="50%" stop-color="#0f293a"/>
+      <stop offset="100%" stop-color="#042f2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="200" cy="240" r="120" fill="none" stroke="#14b8a6" stroke-width="1.5" opacity="0.35"/>
+  <circle cx="200" cy="240" r="88" fill="none" stroke="#2dd4bf" stroke-width="2" opacity="0.55"/>
+  <circle cx="200" cy="240" r="56" fill="none" stroke="#99f6e4" stroke-width="2.5" opacity="0.8"/>
+  <path d="M120 240 L165 240 L180 195 L198 285 L216 215 L230 258 L242 240 L280 240" fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+  <text x="200" y="75" text-anchor="middle" fill="#5eead4" font-family="system-ui,sans-serif" font-size="12" letter-spacing="5">COMING JANUARY 2027</text>
+  <text x="200" y="482" text-anchor="middle" fill="#f8fafc" font-family="Georgia,serif" font-size="38" font-weight="bold" letter-spacing="4">ECHOES</text>
+  <text x="200" y="524" text-anchor="middle" fill="#2dd4bf" font-family="system-ui,sans-serif" font-size="24" letter-spacing="8">BENEATH</text>
+</svg>

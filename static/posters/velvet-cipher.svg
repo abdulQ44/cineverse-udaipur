@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a050b"/>
+      <stop offset="50%" stop-color="#450a1f"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect x="34" y="34" width="332" height="532" fill="none" stroke="#be123c" stroke-width="1.5" opacity="0.65"/>
+  <circle cx="200" cy="235" r="105" fill="none" stroke="#fda4af" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.55"/>
+  <circle cx="200" cy="235" r="72" fill="#0f070c" stroke="#f43f5e" stroke-width="2.5"/>
+  <path d="M200 185 L212 220 L248 220 L218 242 L229 278 L200 256 L171 278 L182 242 L152 220 L188 220 Z" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="200" y="88" text-anchor="middle" fill="#fda4af" font-family="system-ui,sans-serif" font-size="12" letter-spacing="5">VIENNA • 1974</text>
+  <text x="200" y="458" text-anchor="middle" fill="#f8fafc" font-family="Georgia,serif" font-size="22" letter-spacing="6">THE VELVET</text>
+  <text x="200" y="508" text-anchor="middle" fill="#fb7185" font-family="Georgia,serif" font-size="44" font-weight="bold" letter-spacing="4">CIPHER</text>
+  <text x="200" y="548" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11" letter-spacing="3">EVERY NOTE HIDES A SECRET</text>
+</svg>

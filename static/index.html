@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineVerse Udaipur — Movie Ticket Booking</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">C</span>
+        <span>CineVerse <span class="badge badge-gold" style="margin-left:4px;">Udaipur</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <button class="nav-pill active" data-view="now_showing" id="navNowShowing">Now Showing</button>
+        <button class="nav-pill" data-view="coming_soon" id="navComingSoon">Coming Soon</button>
+        <button class="nav-pill" data-view="bookings" id="navMyBookings">My Bookings</button>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="movieSearchInput" placeholder="Search movies, genres, cast..." />
+        </div>
+        <a href="/admin" class="btn btn-sm" id="adminNavLink">Admin Panel</a>
+        <div id="authArea"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="catalogView">
+      <div id="recentBookingBanner"></div>
+      <div id="heroSection"></div>
+
+      <div class="section-bar">
+        <div>
+          <h2 class="section-title" id="catalogHeading">Now Showing in Theaters</h2>
+        </div>
+        <div class="chip-row" id="genreFilterRow"></div>
+      </div>
+
+      <div class="movies-grid" id="moviesGrid"></div>
+    </section>
+
+    <section id="bookingsView" style="display: none;">
+      <div class="section-bar">
+        <div>
+          <h2 class="section-title">My Ticket Bookings</h2>
+          <p class="movie-meta">View digital e-tickets, QR passes, and manage upcoming reservations.</p>
+        </div>
+        <button class="btn btn-sm" id="backToMoviesBtn">← Browse Movies</button>
+      </div>
+      <div id="myBookingsContainer"></div>
+    </section>
+  </main>
+
+  <!-- Booking Flow Modal -->
+  <div class="modal-backdrop" id="bookingModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="bookingModalTitle">Book Tickets</h2>
+          <p class="movie-meta" id="bookingModalSubtitle"></p>
+        </div>
+        <button class="modal-close" id="closeBookingModalBtn" aria-label="Close booking dialog">✕</button>
+      </div>
+
+      <div class="stepper" id="bookingStepper">
+        <div class="step-pill active" data-step="1">1. Showtime</div>
+        <div class="step-pill" data-step="2">2. Select Seats</div>
+        <div class="step-pill" data-step="3">3. Checkout &amp; Pay</div>
+      </div>
+
+      <div id="bookingStepBody"></div>
+    </div>
+  </div>
+
+  <!-- Ticket Pass Viewer Modal -->
+  <div class="modal-backdrop" id="ticketModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="ticketModalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="ticketModalTitle">Digital E-Ticket Pass</h2>
+          <p class="movie-meta">Present this QR code at the cinema entrance</p>
+        </div>
+        <button class="modal-close" id="closeTicketModalBtn" aria-label="Close ticket dialog">✕</button>
+      </div>
+      <div id="ticketModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Auth Modal -->
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="authModalTitle">Welcome to CineVerse</h2>
+          <p class="movie-meta" id="authModalHint">Sign in or create an account to book tickets.</p>
+        </div>
+        <button class="modal-close" id="closeAuthModalBtn" aria-label="Close sign in dialog">✕</button>
+      </div>
+
+      <div class="chip-row" style="margin-bottom: 16px;">
+        <button class="chip active" id="authTabLogin">Sign In</button>
+        <button class="chip" id="authTabRegister">Create Account</button>
+      </div>
+
+      <form id="authForm">
+        <div class="form-group" id="authNameGroup" style="display: none;">
+          <label for="authName">Full Name</label>
+          <input class="form-control" type="text" id="authName" placeholder="Aarav Rathore" />
+        </div>
+        <div class="form-group">
+          <label for="authEmail">Email Address</label>
+          <input class="form-control" type="email" id="authEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="authPassword">Password</label>
+          <input class="form-control" type="password" id="authPassword" placeholder="Minimum 6 characters" required />
+        </div>
+        <div id="authErrorMsg" style="color: #fda4af; font-size: 0.85rem; margin-bottom: 10px;"></div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;" id="authSubmitBtn">Sign In</button>
+      </form>
+
+      <div class="panel" style="margin-top: 16px; padding: 12px;">
+        <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px;">
+          Quick Demo Access:
+        </div>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" class="btn btn-sm" id="demoCustomerBtn">Fill Demo Customer</button>
+          <a href="/admin" class="btn btn-sm">Go to Admin Login →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

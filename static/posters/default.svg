@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="200" cy="240" r="76" fill="none" stroke="#f59e0b" stroke-width="3"/>
+  <polygon points="182,206 182,274 240,240" fill="#f59e0b"/>
+  <text x="200" y="490" text-anchor="middle" fill="#f8fafc" font-family="Georgia,serif" font-size="28" font-weight="bold" letter-spacing="3">CINEVERSE</text>
+  <text x="200" y="524" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="12" letter-spacing="4">FEATURE PRESENTATION</text>
+</svg>
